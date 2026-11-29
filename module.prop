@@ -1,0 +1,6 @@
+id=yafm
+name=Yet Another Font Manager
+version=1.0.0
+versionCode=100
+author=h1nchek
+description=Systemless Android font manager with XML diagnostics, static font profiles, and rollback-safe apply.
