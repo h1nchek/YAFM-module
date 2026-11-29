@@ -1,5 +1,3 @@
-# <img src="docs/images/yafm-mark.png" width="34" align="center" alt="YAFM"> YAFM
-
 ### Yet Another Font Manager · Android / KernelSU
 
 <p align="center">
