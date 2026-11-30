@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" alt="YAFM icon" width="128">
+  <img src="icon.svg" alt="YAFM gold Y icon" width="128">
 </p>
 
 ### Yet Another Font Manager · Android / KernelSU
