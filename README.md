@@ -28,7 +28,7 @@
 
 ## ✨ What is YAFM?
 
-**YAFM (Yet Another Font Manager)** is a systemless Android font module with a dedicated KernelSU WebUI.
+**YAFM (Yet Another Font Manager)** is a systemless Android font module with a dedicated KernelSU WebUI and release update checker.
 
 It lets you inspect the system font configuration, stage a custom static TTF/OTF profile, apply it to YAFM-managed Roboto slots, and return to the ROM's original fonts when needed.
 
@@ -53,7 +53,7 @@ The interface uses a graphite-and-gold visual identity: minimal, readable, and f
 | 🔤 | **Font profiles** | Import static TTF/OTF files from your font folder |
 | 🛡️ | **Systemless apply** | Uses a YAFM-managed overlay instead of directly modifying system partitions |
 | ↩️ | **Restore** | Removes only YAFM-managed overlay files |
-| 📦 | **Backup & rollback** | Keeps backups before applying and attempts rollback on activation failure |
+| 📦 | **Backup & rollback** | Keeps backups before applying and attempts rollback on activation failure |\n| 🔄 | **Update checker** | Checks GitHub Releases and links to the latest available version |
 
 ## 📥 Installation
 
