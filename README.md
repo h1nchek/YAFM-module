@@ -88,6 +88,7 @@ The interface uses a graphite-and-gold visual identity: minimal, readable, and f
 ## 🗺️ Roadmap
 
 - [x] First public release — v1.0.0
+- [x] Maintenance update — v1.0.1 (update checker and reliability fixes)
 - [x] KernelSU WebUI
 - [x] Static TTF/OTF profile workflow
 - [x] Diagnostics and restore flow
