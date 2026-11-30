@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="YAFM icon" width="128">
+</p>
+
 ### Yet Another Font Manager · Android / KernelSU
 
 <p align="center">
