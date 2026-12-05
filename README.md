@@ -53,7 +53,8 @@ The interface uses a graphite-and-gold visual identity: minimal, readable, and f
 | 🔤 | **Font profiles** | Import static TTF/OTF files from your font folder |
 | 🛡️ | **Systemless apply** | Uses a YAFM-managed overlay instead of directly modifying system partitions |
 | ↩️ | **Restore** | Removes only YAFM-managed overlay files |
-| 📦 | **Backup & rollback** | Keeps backups before applying and attempts rollback on activation failure |\n| 🔄 | **Update checker** | Checks GitHub Releases and links to the latest available version |
+| 📦 | **Backup & rollback** | Keeps backups before applying and attempts rollback on activation failure |
+| 🔄 | **Update checker** | Checks GitHub Releases and links to the latest available version |
 
 ## 📥 Installation
 
